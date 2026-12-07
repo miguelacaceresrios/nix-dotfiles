@@ -1,0 +1,30 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "kitty",
+    "source": "~/.config/fastfetch/buda.png",
+    "width": 30
+  },
+  "display": {
+    "separator": "  ",
+    "color": { "keys": "38;2;232;180;194", "title": "38;2;212;192;142" }
+  },
+  "modules": [
+    "title",
+    { "type": "custom", "format": "\u001b[38;2;212;192;142m─────────── ❤ ───────────" },
+    { "type": "os",       "key": "  os"     },
+    { "type": "kernel",   "key": "  kernel" },
+    { "type": "wm",       "key": "  wm"     },
+    { "type": "shell",    "key": "  shell"  },
+    { "type": "terminal", "key": "  term"   },
+    { "type": "packages", "key": "  pkgs"   },
+    { "type": "memory",   "key": "  mem"    },
+    { "type": "uptime",   "key": "  uptime" },
+    { "type": "custom", "format": "\u001b[38;2;212;192;142m─── it's going to be okay ───" }
+  ]
+}
+
+// Para usar el ASCII del loto en vez de la imagen, cambia el bloque "logo" por:
+// "logo": { "type": "file", "source": "~/.config/fastfetch/lotus.txt",
+//   "color": { "1": "38;2;232;180;194", "2": "38;2;143;184;164" },
+//   "padding": { "top": 1, "right": 4 } }
